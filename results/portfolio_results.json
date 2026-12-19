@@ -1,0 +1,61 @@
+{
+  "hardware": "Kaggle, NVIDIA Tesla T4, 4-vCPU Intel Xeon @ 2.0 GHz",
+  "problems": 3456,
+  "rebalances": 108,
+  "lambdas": 32,
+  "assets": 30,
+  "fista_iters": 3000,
+  "timing": {
+    "cpu_openmp_4_threads_s": 74.5167,
+    "gpu_t4_median_ms": 3792.5354,
+    "speedup": 19.65,
+    "gpu_ms_per_problem": 1.097,
+    "cvxpy_clarabel_ms_per_problem_single_thread": 7.33
+  },
+  "cpu_gpu_max_abs_weight_diff": 8.47e-15,
+  "vs_cvxpy_clarabel_300_problems": {
+    "max_abs_objective_gap": 7e-09,
+    "median_abs_objective_gap": 6.1e-10,
+    "max_abs_weight_diff": 0.000517
+  },
+  "out_of_sample_2023_on": {
+    "equal_weight": {
+      "ann_ret": 0.196,
+      "ann_vol": 0.119,
+      "sharpe": 1.65,
+      "maxdd": 0.143
+    },
+    "min_variance": {
+      "ann_ret": 0.08,
+      "ann_vol": 0.061,
+      "sharpe": 1.31,
+      "maxdd": 0.062
+    },
+    "mean_variance_lambda_0.0316": {
+      "ann_ret": 0.134,
+      "ann_vol": 0.086,
+      "sharpe": 1.56,
+      "maxdd": 0.079
+    }
+  },
+  "full_2018_2026": {
+    "equal_weight": {
+      "ann_ret": 0.149,
+      "ann_vol": 0.157,
+      "sharpe": 0.95,
+      "maxdd": 0.295
+    },
+    "min_variance": {
+      "ann_ret": 0.05,
+      "ann_vol": 0.071,
+      "sharpe": 0.7,
+      "maxdd": 0.17
+    },
+    "mean_variance_lambda_0.0316": {
+      "ann_ret": 0.087,
+      "ann_vol": 0.091,
+      "sharpe": 0.95,
+      "maxdd": 0.182
+    }
+  }
+}
